@@ -62,4 +62,30 @@ force clone specific commit
       git reset --hard  $SHA1
 
 ---------
+from 
+http://stackoverflow.com/questions/4674226/does-github-keep-deleted-remote-branches-in-history-if-so-can-those-be-restore
+ 
+Yes, it's possible to restore a deleted branch from git.
+Find your Commit ID: Search for a branch using git reflog
+
+If you had the branch in your local git repo within the last 30 days, you may be able to find it in the reflog using the following:
+
+     git reflog
+
+Search for the branch name in the reflog and note the HEAD{x} point or the commit ID.
+Re-create the branch from the Reflog HEAD point:
+
+     git checkout -b branch_name HEAD@{27}
+
+Re-create the branch from the commit ID: Method 1
+
+You can checkout the commit ID and create a branch off of that commit point:
+
+     git checkout -b branch_name <commit id>
+
+Re-create the branch from the commit ID: Method 2
+
+     git branch <commit id>
+
+
 http://prepare.github.io/HTML-Renderer/
