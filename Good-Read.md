@@ -17,3 +17,7 @@ https://github.com/dotnet/corefx/issues/2020
 
 4) .NET Pcl on WinXP
  http://nicolaiarocci.com/taming-portable-class-libraries-and-net-framework-4/
+
+
+5) Microsoft's CoreRT turns C# into cross-platform C++
+http://www.infoworld.com/article/3131551/open-source-tools/microsofts-corert-turns-c-into-cross-platform-c.html
