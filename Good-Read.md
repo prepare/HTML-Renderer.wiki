@@ -28,3 +28,8 @@ http://www.infoworld.com/article/3131551/open-source-tools/microsofts-corert-tur
 6) WriteableBitmap
 
 https://msdn.microsoft.com/en-us/library/system.windows.media.imaging.writeablebitmap.aspx
+
+7) DrawLineAA
+
+https://courses.engr.illinois.edu/ece390/archive/archive-f2000/mp/mp4/anti.html#algo
+
