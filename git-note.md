@@ -118,5 +118,10 @@ Finally, to check the currently set proxy:
      git config --global --get http.proxy
 
 
+-----
+ubutu 14.04 , add keyserver behide proxy,
+add  --keyserver-options http-proxy=<myProxy> 
+eg...
 
+sudo apt-key adv --keyserver-options http-proxy=<myProxy>  --keyserver ...
  
