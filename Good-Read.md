@@ -33,3 +33,9 @@ https://msdn.microsoft.com/en-us/library/system.windows.media.imaging.writeableb
 
 https://courses.engr.illinois.edu/ece390/archive/archive-f2000/mp/mp4/anti.html#algo
 
+
+
+
+    bool is64BitsApp = System.Runtime.InteropServices.Marshal.SizeOf(typeof(IntPtr)) == 8; //this check if app is 32 or 64 bits
+            //Type glfwInterop = (IntPtr.Size == 8) ? typeof(Glfw64) : typeof(Glfw32); //this check actual machine 32 or 64 bits, not app is 32 or 64 bits
+            Type glfwInterop = (is64BitsApp) ? typeof(Glfw64) : typeof(Glfw32);
