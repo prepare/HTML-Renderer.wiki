@@ -19,7 +19,7 @@ note: from source folder of HTML-Renderer
 5) To delete a local branch
 
      git branch -d the_local_branch
-
+ 
 -----
 from http://nvie.com/posts/a-successful-git-branching-model/
 
@@ -124,4 +124,10 @@ add  --keyserver-options http-proxy=<myProxy>
 eg...
 
 sudo apt-key adv --keyserver-options http-proxy=<myProxy>  --keyserver ...
+
+---
+
+submodule 
+
+    see https://github.com/blog/2104-working-with-submodules
  
